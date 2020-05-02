@@ -127,21 +127,21 @@ Studi kasus ini adalah menggunakan sumber data dari file JSON. Anda dapat memper
 Membaca File JSON
 Update file application/controllers/Visin.php menjadi seperti berikut ini:
 
-<?php
-defined('BASEPATH') OR exit('No direct script access allowed');
-class Visin extends CI_Controller {
-	public function index()
-	{
-        $dataUrl=base_url('assets/data_row.json');
-        $data=file_get_contents($dataUrl);
-        echo $data;
-        //$this->load->view('visin');
-    }
-    
-}
+* 1. * 1. <?php
+* 1. * 1. defined('BASEPATH') OR exit('No direct script access allowed');
+* 1. * 1. class Visin extends CI_Controller {
+* 1. * 1. 	public function index()
+* 1. * 1. 	{
+* 1. * 1.         $dataUrl=base_url('assets/data_row.json');
+* 1. * 1.         $data=file_get_contents($dataUrl);
+* 1. * 1.         echo $data;
+* 1. * 1.         //$this->load->view('visin');
+* 1. * 1.     }
+* 1. * 1.     
+* 1. * 1. }
 Untuk sementara kode $this->load->view('visin'); dinonaktifkan terlebih dahulu untuk memeriksa apakah file json sudah berhasil dibaca. Pembacaan file json tersebut menggunakan fungsi file_get_contens(). Buka browser utuk memastikan file berhasil terbaca.
 
-![](![cek file json](https://user-images.githubusercontent.com/64686825/80866251-da718d00-8cb7-11ea-9417-832c3c71a936.png))
+![cek file json](https://user-images.githubusercontent.com/64686825/80866885-6c2ec980-8cbb-11ea-8e5b-ef7cfe9b7885.png)
 
 ### Menentukan Layout Visualisasi
 Layout visualisasi kita susun berdasarkan problem statemen yang sudah dibuat. Studi kasus ini menggunakan 5 problem statement sehingga akan menghasilkan 5 grafik visualisasi. Kita akan menentukan 5 grafik tersebut dalam layout berikut:
