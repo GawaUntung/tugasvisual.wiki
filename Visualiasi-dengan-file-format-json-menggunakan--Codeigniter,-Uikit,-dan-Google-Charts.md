@@ -26,39 +26,38 @@ Buka file application/config/autoload.php dan cari baris kode $autoload['helper'
 
 Buat file application/views/visin.php dan isi dengan kode berikut;
 
-<?php
-defined('BASEPATH') OR exit('No direct script access allowed');
-?><!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Visin Google Charts</title>
-<link rel="stylesheet" href="<?php echo base_url('vendor/uikit/css/'); ?>uikit.css">
-</head>
-<body>
-<div class="uk-flex uk-flex-column uk-flex-middle uk-flex-center uk-height-viewport" style="background-color:#ccc; height:300px;">
-<span>Hello</span>  
-<div uk-spinner></div>
-</div>
-<script src="<?php echo base_url('vendor/uikit/js/'); ?>uikit.js"></script>
-</body>
-</html>
+> <?php
+> defined('BASEPATH') OR exit('No direct script access allowed');
+> ?><!DOCTYPE html>
+> <html lang="en">
+> <head>
+> <meta charset="utf-8">
+> <title>Visin Google Charts</title>
+> <link rel="stylesheet" href="<?php echo base_url('vendor/uikit/css/'); ?>uikit.css">
+> </head>
+> <body>
+> <div class="uk-flex uk-flex-column uk-flex-middle uk-flex-center uk-height-viewport" style="background-color:#ccc; height:300px;">
+> <span>Hello</span>  
+> <div uk-spinner></div>
+> </div>
+> <script src="<?php echo base_url('vendor/uikit/js/'); ?>uikit.js"></script>
+> </body>
+> </html>
 
 
 Buat file application/controllers/Visin.php dan isi dengan kode dibawah ini. Fungsi $this->load->view('visin'); akan menampilkan view ke file views/visin.php.
-<?php
-defined('BASEPATH') OR exit('No direct script access allowed');
-class Visin extends CI_Controller {
-public function index()
-{
-	$this->load->view('visin');
-}
-}
+> <?php
+> defined('BASEPATH') OR exit('No direct script access allowed');
+> class Visin extends CI_Controller {
+> public function index()
+> {
+> 	$this->load->view('visin');
+> }
+> }
 Update file application/config/routes.php. Cari baris kode yang berisi $route['default_controller'] = 'welcome'; dan ganti menjadi $route['default_controller'] = 'visin';. Ini akan membuat default controller mengarah ke Visin.php sehingga saat diakses melalui browser localhost/visin-gcharts maka akan mengarah ke halaman visin.
 Yeah! Uikit sudah berhasil dipasang di Codeigniter. Kode pada langkah 4 akan membuat spinner yang berada di tengah halaman.
 
-![](![insatll uiikit](https://user-images.githubusercontent.com/64686825/80866234-c7f75380-8cb7-11ea-80ae-5b79852d6668.png))
-
+![insatll uiikit](https://user-images.githubusercontent.com/64686825/80866817-0b9f8c80-8cbb-11ea-852e-442b96db141e.png)
 
 ### Instalasi Google Charts
 Google Charts merupakan framework visualisasi data. Berisi grafik-grafik yang dapat digunakan secara mudah untuk memvisualkan data. Google Charts tidak menyediakan file-file yang harus disimpan dalam file lokal kita, tapi menyediakan tautan librari yang dapat diintegrasikan kedalam proyek Codeigniter. Ikuti langkah berikut untuk memasang Google Charts kedalam Codeigniter.
