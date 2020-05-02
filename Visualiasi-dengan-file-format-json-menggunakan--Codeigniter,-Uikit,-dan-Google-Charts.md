@@ -1,6 +1,6 @@
 Untuk clonning bisa diakses melalui [link cloning](https://github.com/GawaUntung/tugasvisual.git) (klik)
 
-![](![hasil2](https://user-images.githubusercontent.com/64686825/80866121-47385780-8cb7-11ea-9658-c4067a71d45e.png))
+![gambar hasil ](![hasil](https://user-images.githubusercontent.com/64686825/80866742-97fd7f80-8cba-11ea-8367-849c2eb21c5d.png))
 
 Langkah awal yang kita lakukan adalah menginstall XAMP tentunya
 setelah itu baru install Codeigniter, Uikit, dan Google Charts
