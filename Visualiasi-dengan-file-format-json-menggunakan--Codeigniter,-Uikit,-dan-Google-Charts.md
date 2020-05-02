@@ -63,62 +63,63 @@ Yeah! Uikit sudah berhasil dipasang di Codeigniter. Kode pada langkah 4 akan mem
 Google Charts merupakan framework visualisasi data. Berisi grafik-grafik yang dapat digunakan secara mudah untuk memvisualkan data. Google Charts tidak menyediakan file-file yang harus disimpan dalam file lokal kita, tapi menyediakan tautan librari yang dapat diintegrasikan kedalam proyek Codeigniter. Ikuti langkah berikut untuk memasang Google Charts kedalam Codeigniter.
 
 Lampirkan tautan librari Javascript pada elemen head. Update file application/views/visin.php:
-...
-<head>
-<meta charset="utf-8">
-<title>Visin Google Charts</title>
-<link rel="stylesheet" href="<?php echo base_url('vendor/uikit/css/'); ?>uikit.css">
-<script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>    
-</head>
-...
+> ...
+> <head>
+> <meta charset="utf-8">
+> <title>Visin Google Charts</title>
+> <link rel="stylesheet" href="<?php echo base_url('vendor/uikit/css/'); ?>uikit.css">
+> <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>    
+> </head>
+> ...
 Buat sample grafik berikut ini untuk memeriksa apakah librari sudah berhasil diintegrasikan kedalam Codeigniter. Update file application/views/visin.php
-<?php
-defined('BASEPATH') OR exit('No direct script access allowed');
-?><!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Visin Google Charts</title>
-<link rel="stylesheet" href="<?php echo base_url('vendor/uikit/css/'); ?>uikit.css">
-<script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
-<script type="text/javascript">
-  // Mengambil API visualisasi.
-  google.charts.load('current', {'packages':['corechart']});
-  // Memanggil fungsi drawChart()
-  google.charts.setOnLoadCallback(drawChart);
-  // Menentukan data yang akan ditampilkan
-  function drawChart() {
-    // Membuat data tabel
-    var data = new google.visualization.DataTable();
-    data.addColumn('string', 'Topping');
-    data.addColumn('number', 'Slices');
-    data.addRows([
-      ['Mushrooms', 3],
-      ['Onions', 1],
-      ['Olives', 1],
-      ['Zucchini', 1],
-      ['Pepperoni', 2]
-    ]);
-    // Tentukan pengaturan chart
-    var options = {'title':'How Much Pizza I Ate Last Night',
-                   'width':400,
-                   'height':300};
-    // Gambar chart kedalam elemen dengan id 'diagram-pie' yang ada dalam body
-    var chart = new google.visualization.PieChart(document.getElementById('diagram-pie'));
-    chart.draw(data, options);
-  }
-</script>   
-</head>
-<body>
-<div class="uk-flex uk-flex-column uk-flex-middle uk-flex-center uk-height-viewport" style="background-color:#ccc; height:300px;">
-<div id="diagram-pie"></div>
-</div>
-<script src="<?php echo base_url('vendor/uikit/js/'); ?>uikit.js"></script>
-</body>
-</html>
+> <?php
+> defined('BASEPATH') OR exit('No direct script access allowed');
+> ?><!DOCTYPE html>
+> <html lang="en">
+> <head>
+> <meta charset="utf-8">
+> <title>Visin Google Charts</title>
+> <link rel="stylesheet" href="<?php echo base_url('vendor/uikit/css/'); ?>uikit.css">
+> <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+> <script type="text/javascript">
+>   // Mengambil API visualisasi.
+>   google.charts.load('current', {'packages':['corechart']});
+>   // Memanggil fungsi drawChart()
+>   google.charts.setOnLoadCallback(drawChart);
+>   // Menentukan data yang akan ditampilkan
+>   function drawChart() {
+>     // Membuat data tabel
+>     var data = new google.visualization.DataTable();
+>     data.addColumn('string', 'Topping');
+>     data.addColumn('number', 'Slices');
+>     data.addRows([
+>       ['Mushrooms', 3],
+>       ['Onions', 1],
+>       ['Olives', 1],
+>       ['Zucchini', 1],
+>       ['Pepperoni', 2]
+>     ]);
+>     // Tentukan pengaturan chart
+>     var options = {'title':'How Much Pizza I Ate Last Night',
+>                    'width':400,
+>                    'height':300};
+>     // Gambar chart kedalam elemen dengan id 'diagram-pie' yang ada dalam body
+>     var chart = new google.visualization.PieChart(document.getElementById('diagram-pie'));
+>     chart.draw(data, options);
+>   }
+> </script>   
+> </head>
+> <body>
+> <div class="uk-flex uk-flex-column uk-flex-middle uk-flex-center uk-height-viewport" style="background-color:#ccc; height:300px;">
+> <div id="diagram-pie"></div>
+> </div>
+> <script src="<?php echo base_url('vendor/uikit/js/'); ?>uikit.js"></script>
+> </body>
+> </html>
 Akses melalui localhost/visin-gcharts. Yups! Visualisasi pertama kita berhasil ditampilkan.
 
-![](![googlechorer](https://user-images.githubusercontent.com/64686825/80866240-cf1e6180-8cb7-11ea-9eae-c82f42d1e9ae.png))
+![googlechorer](https://user-images.githubusercontent.com/64686825/80866836-2a058800-8cbb-11ea-8528-ea24783464c8.png)
+
 
 ### Menyiapkan Data dalam File JSON
 Studi kasus ini adalah menggunakan sumber data dari file JSON. Anda dapat memperoleh data tersebut di repostori Github. Untuk menggunakan file JSON tersebut pada project Codeigniter, buat folder pada proyek Codeigniter visin-gcharts/assets dan letakkan file json di dalamnya.
