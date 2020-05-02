@@ -2,8 +2,6 @@ Untuk clonning bisa diakses melalui [link cloning](https://github.com/GawaUntung
 
 ![](![hasil2](https://user-images.githubusercontent.com/64686825/80866121-47385780-8cb7-11ea-9658-c4067a71d45e.png))
 
-![hasil](https://user-images.githubusercontent.com/64686825/80866124-499ab180-8cb7-11ea-8a65-61e7ba1a6889.png) 
-
 Langkah awal yang kita lakukan adalah menginstall XAMP tentunya
 setelah itu baru install Codeigniter, Uikit, dan Google Charts
 
@@ -12,10 +10,11 @@ setelah itu baru install Codeigniter, Uikit, dan Google Charts
 Codeigniter merupakan perangkat lunak dengan sumber daya terbuka (open source) yang dapat digunakan oleh pengembang dalam membangun aplikasi berbasis server menggunakan bahasa PHP. Codeigniter dapat diperoleh dengan cara mengunduh di website resminya. Instalasi codeigniter dilakukan dengan cara:
 
 Unduh file master Codeigniter v3.x.x
-Extrak file CI dan letakkan folder CI pada folder htdocs Xampp. Nama folder yang kita gunakan adalah visin-gcharts.
+Extrak file CI dan letakkan folder CI pada folder htdocs Xampp. 
+Nama folder yang kita gunakan adalah visin-gcharts.
 Pastikan Xampp sudah berjalan dan akses melalui browser ke alamat localhost/visin-gcharts.
+![ci](https://user-images.githubusercontent.com/64686825/80866679-39d09c80-8cba-11ea-91a8-3102a75bb3e6.png)
 
-![](![ci](https://user-images.githubusercontent.com/64686825/80866227-bdd55500-8cb7-11ea-8ebc-990348985597.png))
 
 ### ## Instalasi Uikit
 Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membuat elemen-elemen desain seperti card dan layout. Uikit menyediakan file CSS dan Javascript yang dapat kita integrasikan pada project Codeigniter. Berikut ini adalah langkah untuk mengintegrasikan Uikit kedalam Codeigniter:
